@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-11
+
+### Changed
+
+- Raised minimum `laravel/mcp` constraint from `^0.7` to `^1.2` to resolve
+  upstream security advisories (`GHSA-xm6v-m5jf-fqcc`, `GHSA-m25c-38v7-94p8`,
+  `GHSA-mx2h-h55v-pm44`) and verified compatibility with Laravel `13.46.0` (#2).
+
 ## [1.1.2] - 2026-05-06
 
 ### Changed
