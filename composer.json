@@ -26,7 +26,7 @@
     "require": {
         "php": "^8.4",
         "laravel/framework": "^12.0 || ^13.0",
-        "laravel/mcp": "^0.7",
+        "laravel/mcp": "^1.2",
         "nikic/php-parser": "^5.0",
         "symfony/finder": "^7.4 || ^8.0"
     },
